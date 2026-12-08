@@ -1,0 +1,22 @@
+{
+  "model_name": "RandomForestClassifier (Tuned)",
+  "model_version": "1.0.0",
+  "best_params": {
+    "classifier__max_depth": 6,
+    "classifier__min_samples_split": 10,
+    "classifier__n_estimators": 150
+  },
+  "metrics": {
+    "Model": "Random Forest (Tuned)",
+    "Accuracy": 0.7466,
+    "Precision": 0.5143,
+    "Recall": 0.8155,
+    "F1-Score": 0.6308,
+    "ROC-AUC": 0.8425,
+    "TN": 747,
+    "FP": 288,
+    "FN": 69,
+    "TP": 305
+  },
+  "feature_count": 30
+}
